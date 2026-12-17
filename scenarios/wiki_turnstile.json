@@ -1,0 +1,24 @@
+[
+  {
+    "meta": "trigger",
+    "url_match": "wiki-masters.com",
+    "detect_text": "Vérification rapide",
+    "cooldown_s": 300
+  },
+  {
+    "id": "trg-turnstile-1",
+    "selector": {
+      "kind": "none",
+      "selector": "",
+      "unique": true
+    },
+    "action": {
+      "type": "turnstile",
+      "value": ""
+    },
+    "outcome": "expected",
+    "url": "https://www.wiki-masters.com/",
+    "title": "watcher",
+    "capturedAt": "2026-10-25T13:09:37"
+  }
+]

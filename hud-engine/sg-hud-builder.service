@@ -1,0 +1,20 @@
+[Unit]
+Description=Action Builder HUD on the persistent Chrome (CDP)
+After=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+# Point at the CDP port of the persistent (noVNC-visible) Chrome.
+Environment=HUD_CDP_URL=http://127.0.0.1:9222
+# Optional: only inject the HUD into matching tabs (e.g. wiki-masters).
+#Environment=HUD_URL_FILTER=wiki-masters
+# Adjust to your deployment paths. The service needs the action_builder
+# package (hud.js, actions.py, ...) next to the engine scripts.
+WorkingDirectory=/home/ubuntu/applications/vnc-hud
+ExecStart=/usr/bin/python3 /home/ubuntu/applications/vnc-hud/vnc_hud_builder.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

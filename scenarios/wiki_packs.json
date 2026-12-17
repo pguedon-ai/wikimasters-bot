@@ -1,0 +1,46 @@
+[
+  {
+    "meta": "start_url",
+    "value": "https://www.wiki-masters.com/pulls"
+  },
+  {
+    "meta": "loop",
+    "while_selector": "button:has(span:has-text(\"Ouvrir\"))"
+  },
+  {
+    "id": "ab-mvo5w5mn-1",
+    "selector": {
+      "kind": "script",
+      "selector": "[data-ab-target]",
+      "unique": true,
+      "script": "return Array.from(document.querySelectorAll('button span')).find(function(s){ return s.textContent.trim() === 'Ouvrir'; });",
+      "vars": {}
+    },
+    "action": {
+      "type": "click",
+      "value": ""
+    },
+    "outcome": "expected",
+    "url": "https://www.wiki-masters.com/pulls",
+    "title": "WikiMasters",
+    "capturedAt": "2026-10-25T18:29:09.120Z"
+  },
+  {
+    "id": "ab-mvo5xcep-2",
+    "selector": {
+      "kind": "script",
+      "selector": "[data-ab-target]",
+      "unique": true,
+      "script": "return Array.from(document.querySelectorAll('button.w-12.h-12')).sort(function(a,b){ return b.getBoundingClientRect().x - a.getBoundingClientRect().x; })[0];",
+      "vars": {}
+    },
+    "action": {
+      "type": "repeat_click",
+      "value": "8"
+    },
+    "outcome": "expected",
+    "url": "https://www.wiki-masters.com/pulls",
+    "title": "WikiMasters",
+    "capturedAt": "2026-10-25T18:30:04.562Z"
+  }
+]
